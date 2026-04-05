@@ -1,0 +1,401 @@
+/* ================= Reset ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(180deg, #ffffff 0%, #eeebff 70%, #ebe8ff 100%, #e1deff 100%);
+}
+
+/* ================= Bootstrap Overrides ================= */
+.text-primary {
+    color: #6851ff !important;
+}
+
+/* ================= Navbar ================= */
+.navbar {
+    background: #fff;
+    padding: 15px 0;
+}
+
+.nav-link {
+    color: #000;
+    font-weight: 400;
+}
+
+/* ================= About Us ================= */
+.about-us {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.about-us h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.about-us p {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* ================= Hero 2 ================= */
+.hero-2 {
+    display: flex;
+    height: 400px;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+.company-description {
+    text-align: left;
+    padding-left: 40px;
+    
+}
+
+.main-text h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+}
+
+.main-text h2 {
+    margin-top: 10px;
+}
+
+/* ================= Company Description ================= */
+.company-description h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.company-description p {
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+/* ================= Cards ================= */
+.card-box {
+    border-radius: 20px;
+    padding: 25px;
+    height: 100%;
+    text-align: center;
+}
+
+.card-box h4 {
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.card-box p {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.card-img {
+    width: 140px;
+    object-fit: contain;
+}
+
+.yellow .card-img {
+    width: 180px;
+}
+
+/* Card Colors */
+.pink {
+    background: #e6b3c6;
+}
+
+.blue {
+    background: #a9bfdc;
+}
+
+.orange {
+    background: #f4c38e;
+}
+
+.purple {
+    background: #c8b7e6;
+}
+
+.yellow {
+    background: #f3e37c;
+}
+
+/* ================= News Section ================= */
+.news {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.news h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.news .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.news .col-md-4 {
+    display: flex;
+    flex: 1 1 calc(33.333% - 20px);
+}
+
+.news-card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.news-card:hover {
+    transform: translateY(-10px);
+}
+
+.news-card img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 15px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.news-content h5 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #6851ff;
+    margin-bottom: 10px;
+}
+
+.news-content p {
+    flex-grow: 1;
+    margin: 0;
+}
+
+/* ================= Contact Section ================= */
+.contact-section {
+    padding: 60px 0;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact-section .title {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.contact-section .subtitle {
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.form-wrapper {
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.custom-input {
+    height: 55px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+}
+
+.textarea {
+    height: 180px;
+    resize: none;
+}
+
+.submit-btn {
+    background: #6851ff;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 6px;
+    font-weight: 600;
+    border: none;
+    box-shadow: 0 5px 10px rgba(104, 81, 255, 0.4);
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #5742d6;
+}
+
+/* ================= Mission & Vision ================= */
+.mission-block,
+.vision-block {
+    padding: 2rem;
+    border-radius: 0.5rem;
+    background: #f8f8f8;
+}
+
+.mission-block h3,
+.vision-block h3 {
+    color: #6851ff;
+    margin-bottom: 12px;
+}
+
+/* ================= Footer ================= */
+.footer-section {
+    background: linear-gradient(180deg, #5b46e6, #8a4df3);
+    color: #fff;
+}
+
+.footer-logo img {
+    width: auto;
+    max-width: 200px;
+}
+
+.footer-tagline {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.heart {
+    color: red;
+}
+
+.footer-text {
+    max-width: 600px;
+    font-size: 16px;
+    line-height: 1.7;
+    opacity: 0.95;
+}
+
+.footer-social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin-right: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+
+.footer-social a:hover {
+    background: #fff;
+    color: #5b46e6;
+    transform: translateY(-4px);
+}
+
+.footer-heading {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 14px;
+}
+
+.footer-links a,
+.footer-email {
+    font-size: 16px;
+    color: #fff;
+    text-decoration: none;
+    opacity: 0.95;
+}
+
+.footer-links a:hover,
+.footer-email:hover {
+    text-decoration: underline;
+}
+
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 30px;
+    padding-left: 200px;
+}
+
+.footer-email {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.footer-bottom {
+    border-top: 2px solid white;
+    padding: 18px 0;
+    font-size: 15px;
+    text-align: center;
+}
+
+.footer-bottom a {
+    color: #fff;
+}
+
+.footer-bottom a:hover {
+    text-decoration: underline;
+}
+
+/* ================= Responsive ================= */
+@media (max-width: 992px) {
+    .news .col-md-4 {
+        flex: 1 1 calc(50% - 20px);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-2 {
+        height: 400px;
+    }
+
+    .company-description {
+        padding-top: 20px;
+    }
+
+    .main-text h1 {
+        font-size: 2rem;
+    }
+
+    .card-img {
+        width: 100px;
+    }
+
+    .footer-contact {
+        padding-left: 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .news .col-md-4 {
+        flex: 1 1 100%;
+    }
+}
